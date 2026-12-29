@@ -1,39 +1,49 @@
-
-<!-- Animated Typing Intro -->
+<!-- Animated Typing Section 1: About Me -->
 <div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=false&width=650&lines=Full-Stack+Web+Developer+%F0%9F%9A%80;PHP+%7C+CodeIgniter+%7C+Laravel+%7C+React+%7C+Django;Building+Scalable+Apps+%26+Cloud+Solutions+%E2%98%81%EF%B8%8F" alt="Typing SVG" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&duration=2500&pause=800&color=00F5D4&center=true&vCenter=true&width=550&lines=%F0%9F%92%AB+ABOUT+ME;%E2%9A%A1+FULL-STACK+DEVELOPER;%F0%9F%9A%80+OPEN+TO+COLLABORATION" alt="About Me Animated" />
+</div>
+
+<div align="center">
+
+> 💡 **Code with purpose, design with clarity, deploy for scale.**
+
+- 🔭 **Working On:** Scalable web apps with **PHP (CodeIgniter 4, Laravel)**, **React + Vite**, & **Django**
+- 🧠 **Languages:** **PHP**, **JavaScript**, **C++**, **Java**, **HTML5**, **CSS3**
+- ☁️ **Cloud & Databases:** **AWS**, **Alibaba Cloud**, **MySQL**, **MongoDB**, **Apache**, **Apache Flink**
+- 🎨 **UI / Design:** **Figma**, **Framer**, **Canva**, **Adobe**
+- 📫 **Email:** [sagarsingh395sagar@gmail.com](mailto:sagarsingh395sagar@gmail.com)
+
 </div>
 
 <br/>
 
-## 💫 About Me
-
-- 🔭 Passionate **Full-Stack Developer** experienced in **PHP (CodeIgniter, Laravel)**, **JavaScript (React, Vite)**, **Python (Django)**, **Java**, and **C++**.
-- ☁️ Building and deploying applications with **AWS**, **Alibaba Cloud**, **Apache**, **MySQL**, and **MongoDB**.
-- 🎨 Crafting clean UI/UX with **Figma**, **Framer**, **Canva**, and **Adobe**.
-- 📫 Reach me at **[sagarsingh395sagar@gmail.com](mailto:sagarsingh395sagar@gmail.com)**
-
----
-
-## 🌐 Connect With Me
-
+<!-- Animated Social Buttons -->
 <div align="center">
   <a href="https://instagram.com/sagar_singh-1303" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+    <img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
   <a href="mailto:sagarsingh395sagar@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
   <a href="https://github.com/sagarsingh395" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GITHUB-7B2CBF?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
+  <img src="https://komarev.com/ghpvc/?username=sagarsingh395&color=00f5d4&style=for-the-badge&label=VIEWS" alt="Profile Views" />
 </div>
 
----
+<br/>
 
-## 💻 Tech Stack
+<!-- Animated Divider -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a0b2e,50:7b2cbf,100:00f5d4&height=3&animation=fadeIn" width="90%" alt="Divider" />
+</div>
+
+<br/>
+
+<!-- Animated Typing Section 2: Tech Stack -->
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&duration=2500&pause=800&color=C77DFF&center=true&vCenter=true&width=550&lines=%F0%9F%92%BB+TECH+STACK+%26+TOOLS;%E2%9A%99%EF%B8%8F+FRONTEND+%7C+BACKEND+%7C+CLOUD" alt="Tech Stack Animated" />
+</div>
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,react,vite,php,laravel,django,cpp,java,mysql,mongodb,aws,git,github,figma,vitest&perline=9" alt="Tech Stack Icons" />
@@ -52,27 +62,31 @@
   <img src="https://img.shields.io/badge/Adobe-FF0000?style=for-the-badge&logo=adobe&logoColor=white" alt="Adobe" />
 </div>
 
----
+<br/>
 
-## 📊 GitHub Analytics
+<!-- Animated Divider -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00f5d4,50:7b2cbf,100:1a0b2e&height=3&animation=fadeIn" width="90%" alt="Divider" />
+</div>
+
+<br/>
+
+<!-- Animated Typing Section 3: GitHub Analytics -->
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&duration=2500&pause=800&color=00F5D4&center=true&vCenter=true&width=550&lines=%F0%9F%93%8A+GITHUB+ANALYTICS+%26+STREAK;%F0%9F%94%A5+LIVE+CONTRIBUTION+ACTIVITY" alt="Analytics Animated" />
+</div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=sagarsingh395&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=sagarsingh395&theme=radical&hide_border=true&ring=00f5d4&fire=c77dff&currStreakLabel=00f5d4" alt="GitHub Streak" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sagarsingh395&theme=tokyo-night&hide_border=true&area=true" width="95%" alt="Contribution Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sagarsingh395&bg_color=1a0b2e&color=00f5d4&line=c77dff&point=ffffff&area=true&hide_border=true" width="95%" alt="Contribution Graph" />
 </div>
 
----
-
+<!-- Animated Waving Neon Footer -->
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=sagarsingh395&color=38bdf8&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
-</div>
-
-<!-- Animated Wave Footer -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38bdf8,50:1e293b,100:0f172a&height=110&section=footer" width="100%" alt="Footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f5d4,50:7b2cbf,100:1a0b2e&height=120&section=footer&animation=twinkling" width="100%" alt="Animated Footer" />
 </div>
