@@ -5,8 +5,6 @@
 
 <div align="center">
 
-> 💡 **Code with purpose, design with clarity, deploy for scale.**
-
 - 🔭 **Working On:** Scalable web apps with **PHP (CodeIgniter 4, Laravel)**, **React + Vite**, & **Django**
 - 🧠 **Languages:** **PHP**, **JavaScript**, **C++**, **Java**, **HTML5**, **CSS3**
 - ☁️ **Cloud & Databases:** **AWS**, **Alibaba Cloud**, **MySQL**, **MongoDB**, **Apache**, **Apache Flink**
