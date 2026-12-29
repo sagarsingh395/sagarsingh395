@@ -1,7 +1,3 @@
-<!-- Animated Wave Header -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:38bdf8&height=200&section=header&text=Hi%20I'm%20Sagar%20Singh&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Backend%20%26%20Cloud%20Enthusiast&descAlignY=58&descSize=16" width="100%" alt="Header" />
-</div>
 
 <!-- Animated Typing Intro -->
 <div align="center">
